@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-04T20:03:27+03:00",
+  "engine": "llama-server",
+  "version": "9500 (3d1998634)",
+  "hardware": {
+    "os": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+    "cpu_cores": 12,
+    "chip": "Apple M2 Pro",
+    "ram": "32 GB"
+  },
+  "model": "Qwen3.5-0.8B",
+  "repeats": 5,
+  "temperature": 0,
+  "flags": [
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18179",
+    "--device",
+    "none",
+    "-ngl",
+    "0",
+    "-fit",
+    "off",
+    "-t",
+    "8",
+    "-tb",
+    "8",
+    "-np",
+    "3",
+    "-c",
+    "12288",
+    "-b",
+    "2048",
+    "-ub",
+    "512",
+    "-fa",
+    "on",
+    "--no-kv-unified",
+    "--cache-ram",
+    "0",
+    "--no-context-shift",
+    "--slots",
+    "--slot-save-path",
+    ".runtime"
+  ],
+  "configs": {
+    "q4_f16": {
+      "quant": "Q4_K_M",
+      "kv": "f16",
+      "file": "models/Qwen3.5-0.8B-Q4_K_M.gguf"
+    },
+    "q4_q8": {
+      "quant": "Q4_K_M",
+      "kv": "q8_0",
+      "file": "models/Qwen3.5-0.8B-Q4_K_M.gguf"
+    },
+    "q8_f16": {
+      "quant": "Q8_0",
+      "kv": "f16",
+      "file": "models/Qwen3.5-0.8B-Q8_0.gguf"
+    }
+  },
+  "input_tokens": {
+    "short": 114,
+    "long": 3214
+  }
+}
